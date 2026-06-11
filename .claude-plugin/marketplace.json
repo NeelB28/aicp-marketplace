@@ -1,15 +1,23 @@
 {
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
   "name": "aicp-marketplace",
-  "version": "1.0.0",
   "description": "Medflix AICP Workshop skills — OCR feedback forms into Excel with one command",
-  "owner": "NeelB28",
-  "repository": "https://github.com/NeelB28/aicp-marketplace",
+  "owner": {
+    "name": "NeelB28"
+  },
   "plugins": [
     {
       "name": "aicp-feedback-ocr",
+      "description": "Reads scanned AICP Workshop Feedback PDFs and writes a formatted .xlsx file matching the Medflix tracking sheet layout.",
+      "author": {
+        "name": "NeelB28"
+      },
+      "category": "productivity",
       "source": {
-        "type": "git-subdir",
-        "path": "plugins/aicp-feedback-ocr"
+        "source": "git-subdir",
+        "url": "https://github.com/NeelB28/aicp-marketplace.git",
+        "path": "plugins/aicp-feedback-ocr",
+        "ref": "main"
       }
     }
   ]

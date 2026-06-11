@@ -1,0 +1,16 @@
+{
+  "name": "aicp-marketplace",
+  "version": "1.0.0",
+  "description": "Medflix AICP Workshop skills — OCR feedback forms into Excel with one command",
+  "owner": "NeelB28",
+  "repository": "https://github.com/NeelB28/aicp-marketplace",
+  "plugins": [
+    {
+      "name": "aicp-feedback-ocr",
+      "source": {
+        "type": "git-subdir",
+        "path": "plugins/aicp-feedback-ocr"
+      }
+    }
+  ]
+}

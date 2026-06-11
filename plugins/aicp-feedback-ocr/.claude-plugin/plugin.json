@@ -1,0 +1,17 @@
+{
+  "name": "aicp-feedback-ocr",
+  "version": "1.0.0",
+  "description": "Reads scanned AICP Workshop Feedback PDFs and writes a formatted .xlsx file matching the Medflix tracking sheet layout (columns A–P).",
+  "author": {
+    "name": "NeelB28"
+  },
+  "repository": "https://github.com/NeelB28/aicp-marketplace",
+  "license": "MIT",
+  "skills": [
+    {
+      "name": "aicp-feedback-ocr",
+      "trigger": "process feedback forms",
+      "path": "skills/aicp-feedback-ocr/SKILL.md"
+    }
+  ]
+}

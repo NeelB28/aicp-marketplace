@@ -9,16 +9,11 @@
     {
       "name": "aicp-feedback-ocr",
       "description": "Reads scanned AICP Workshop Feedback PDFs and writes a formatted .xlsx file matching the Medflix tracking sheet layout.",
-      "author": {
-        "name": "NeelB28"
-      },
-      "category": "productivity",
-      "source": {
-        "source": "git-subdir",
-        "url": "https://github.com/NeelB28/aicp-marketplace.git",
-        "path": "plugins/aicp-feedback-ocr",
-        "ref": "main"
-      }
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./plugins/aicp-feedback-ocr/skills/aicp-feedback-ocr"
+      ]
     }
   ]
 }
